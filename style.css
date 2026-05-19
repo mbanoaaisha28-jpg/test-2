@@ -1,0 +1,73 @@
+  body{
+            background-image: url("https://i.pinimg.com/736x/b1/0a/24/b10a248bc22cfeb71cc2a685e829ffe9.jpg");
+            text-align: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            min-height: 100vh;
+        }
+        h1{ 
+            text-align: center;
+            margin-top: 40px;
+            animation: fadeIn 2s ease-in;
+        }
+            p{
+                text-align: center;
+                font-size: 20px;
+                line-height: 1.5;
+                margin: 20px auto;
+            
+            }
+            img{
+                display: block;
+                margin: 20px auto;
+                width: 200px;
+                justify-content: center;
+                border-radius: 150px;
+                margin-top: 20px;
+                height: 200px;
+            }
+            .my-interactive-button {
+  background-color: rgb(6, 6, 7); /* Matches your current theme */
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.4s ease, transform 0.2s; /* Smooths the change */
+  margin-top: 20px;
+}
+
+/* The hover effect */
+.my-interactive-button:hover {
+  background-color: darkblue; 
+  transform: scale(1.05);     
+}
+.card {
+  background:linear-gradient(155deg,white,blue); 
+  border-radius: 20px;
+  box-shadow:black;
+  padding: 10px;
+  max-width: 550px;
+margin: 100px auto;
+}
+/* This makes the button grow and shrink slightly */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Apply the pulse animation */
+.my-interactive-button {
+  /* ... keep your existing button styles ... */
+  animation: pulse 2s infinite;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+p {
+  animation: fadeIn 2s ease-in;
+}
